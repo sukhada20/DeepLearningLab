@@ -15,6 +15,12 @@ This repository contains the practical assignments completed as part of the Deep
 | 4 | [Regularization Techniques for Deep Learning](./Practical%204/Practical_4.md) | Implement L1/L2 regularization and Dropout to reduce overfitting in housing price prediction; compare with baseline. |
 | 5 | [Hyperparameter Tuning and Model Optimization](./Practical%205/Practical_5.md) | Improve deep learning model performance through tuning learning rate, batch size, number of layers, and activation functions. |
 | 6 | [Handwritten Digit Recognition using CNN](./Practical%206/Practical_6.md) | Design a CNN model to recognize handwritten digits using the MNIST dataset. |
+| 7 | [Dog Breed Classification using Transfer Learning](./Practical%207/Practical_7.md) | Develop an image classifier to identify dog breeds using pretrained CNN architectures. |
+| 8 | [Stock Market Prediction using Recurrent Neural Networks](./Practical%208/Practical_8.md) | Predict stock price trends using historical NASDAQ stock data and RNN/LSTM models. |
+| 9 | [Slot Filling using Recurrent Neural Networks](./Practical%209/Practical_9.md) | Implement sequence labeling for Spoken Language Understanding using RNN/LSTM. |
+| 10 | [Credit Card Fraud Detection using Deep Learning](./Practical%2010/Practical_10.md) | Detect fraudulent credit card transactions using deep neural networks. |
+| 11 | [Convolutional Autoencoder on MNIST Dataset](./Practical%2011/Practical_11.md) | Implement a Convolutional Autoencoder to learn compressed image representations and reconstruct handwritten digits. |
+| 12 | [Generative Adversarial Network (GAN)](./Practical%2012/Practical_12.md) |  Develop a GAN model to generate synthetic handwritten digit images. |
 
 ## Repository Structure
 ```
@@ -37,6 +43,24 @@ This repository contains the practical assignments completed as part of the Deep
 ├── Practical 6/
 │   ├── DL_6.ipynb
 │   └── Practical_6.md
+├── Practical 7/
+│   ├── DL_7.ipynb
+│   └── Practical_7.md
+├── Practical 8/
+│   ├── DL_8.ipynb
+│   └── Practical_8.md
+├── Practical 9/
+│   ├── DL_9.ipynb
+│   └── Practical_9.md
+├── Practical 10/
+│   ├── DL_10.ipynb
+│   └── Practical_10.md
+├── Practical 11/
+│   ├── DL_11.ipynb
+│   └── Practical_11.md
+├── Practical 12/
+│   ├── DL_12.ipynb
+│   └── Practical_12.md
 └── README.md
 ```
 
